@@ -1,14 +1,7 @@
-name: Create daily
-
 on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
   schedule:
     - cron: '30 0 * * *'
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Test workflow
-        run: echo "Daily workflow started!"
